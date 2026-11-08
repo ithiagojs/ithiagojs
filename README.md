@@ -87,26 +87,26 @@ Atualmente busco oportunidades como **Analista de Dados Jr.**, unindo visão ope
 
 ---
 
-## ☁️ Minha Jornada na Nuvem (AWS)
+## ☁️ Conhecimentos em Nuvem (AWS)
 
-> Estudando para a certificação **AWS Cloud Practitioner (CLF-C02)** pela [Escola da Nuvem](https://escoladanuvem.org/) — programa **AWS re/Start**.
+> Formação prática em conceitos de nuvem, arquitetura e serviços essenciais desenvolvida através do programa **AWS re/Start** pela [Escola da Nuvem](https://escoladanuvem.org/).
 
 <div align="center">
 
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner_CLF--C02-Em%20progresso-FF9900?style=for-the-badge&logo=amazon-web-services&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Conhecimentos%20em%20Nuvem-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)
 
 </div>
 
 <br>
 
-| Serviço | O que estou aprendendo |
+| Serviço | Conhecimento e Aplicação |
 | :--- | :--- |
-|  **EC2** | Servidores virtuais, auto scaling e load balancing |
-|  **S3** | Armazenamento, versionamento e CDN com CloudFront |
-|  **Lambda** | Funções serverless para backends leves |
-|  **API Gateway** | Criação de APIs RESTful |
-|  **CloudFormation** | Infraestrutura como código (IaC) |
-|  **IAM** | Gerenciamento de identidade e controle de acesso |
+|  **EC2** | Servidores virtuais, auto scaling e balanceamento de carga (Load Balancer) |
+|  **S3** | Armazenamento de objetos, versionamento e distribuição via CloudFront |
+|  **Lambda** | Funções serverless para automações, rotinas e backends leves |
+|  **API Gateway** | Criação e integração de APIs RESTful |
+|  **CloudFormation** | Fundamentos de infraestrutura como código (IaC) |
+|  **IAM** | Gerenciamento de identidade, políticas de segurança e controle de acesso |
 
 ---
 
