@@ -20,7 +20,7 @@ Sou um profissional em transição para a área de **Dados**, com experiência p
 
 Minha vivência em operação me ensinou que dados não servem apenas para gerar relatórios: eles precisam organizar processos, reduzir ruídos, acompanhar indicadores e apoiar decisões melhores. Hoje direciono essa base para análise de dados, construção de dashboards, tratamento de bases e automações com foco em clareza, consistência e impacto para o negócio.
 
-Atualmente busco oportunidades como **Analista de Dados Jr.**, unindo visão operacional, capacidade analítica e evolução técnica contínua em **Excel, SQL, Python, Power BI e Cloud**.
+Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como **Analista de Dados Jr.**, unindo visão operacional, capacidade analítica e evolução técnica contínua em **Excel, SQL, Python, Power BI e Cloud**. Sou **AWS Certified Cloud Practitioner (CLF-C02)** e curso **Bacharelado em Tecnologia da Informação na UNIVESP**.
 
 <br>
 
@@ -112,7 +112,9 @@ Atualmente busco oportunidades como **Analista de Dados Jr.**, unindo visão ope
 
 ## 🎓 Formação
 
+-  **Bacharelado em Tecnologia da Informação** — UNIVESP (em andamento)
 -  **Análise e Desenvolvimento de Sistemas** — Universidade Cruzeiro do Sul
+-  **AWS Certified Cloud Practitioner (CLF-C02)** — certificação obtida em dezembro de 2026
 -  **Bootcamp Análise de Dados** — Generation Brasil
 -  **AWS re/Start** — Escola da Nuvem
 -  Estudos contínuos em **SQL, Power BI, Python para Dados, Excel Avançado e fundamentos de Cloud**
@@ -130,7 +132,7 @@ Minha principal força está em conectar a visão de quem já viveu a operação
 
 ## 🤝 Vamos conversar?
 
-Estou aberto a oportunidades como Analista de Dados Jr., especialmente em ambientes onde dados, processos e operação precisam caminhar juntos para apoiar decisões melhores.
+Estou aberto a oportunidades de estágio em Dados, BI ou Tecnologia e como Analista de Dados Jr. em São Paulo (híbrido/remoto), especialmente em ambientes onde dados, processos e operação precisam caminhar juntos para apoiar decisões melhores.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ithiagojs" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
