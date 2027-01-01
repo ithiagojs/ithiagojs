@@ -14,7 +14,7 @@
 
 ---
 
-## 🧑‍💼 Sobre mim
+##  Sobre mim
 
 Sou um profissional em transição para a área de **Dados**, com experiência prática em **Produção, Logística, Qualidade e rotinas operacionais**.
 
@@ -26,7 +26,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## 🎯 Foco atual
+##  Foco atual
 
 | Área de Atuação | O que estou desenvolvendo |
 | :--- | :--- |
@@ -38,7 +38,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
 
@@ -74,7 +74,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## 📂 Projetos em destaque
+##  Projetos em destaque
 
 > Soluções construídas para resolver problemas reais — com foco em dados, visualização e análise operacional.
 
@@ -87,7 +87,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## ☁️ Conhecimentos em Nuvem (AWS)
+##  Conhecimentos em Nuvem (AWS)
 
 > Formação prática em conceitos de nuvem, arquitetura e serviços essenciais desenvolvida através do programa **AWS re/Start** pela [Escola da Nuvem](https://escoladanuvem.org/).
 
@@ -110,7 +110,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## 🎓 Formação
+##  Formação
 
 -  **Bacharelado em Tecnologia da Informação** — UNIVESP (em andamento)
 -  **Análise e Desenvolvimento de Sistemas** — Universidade Cruzeiro do Sul
@@ -121,7 +121,7 @@ Atualmente busco oportunidades de **estágio em Dados, BI ou Tecnologia** e como
 
 ---
 
-## 💡 Minha direção profissional
+##  Minha direção profissional
 
 Quero atuar em projetos onde dados ajudem a resolver problemas reais de negócio: bases desorganizadas, indicadores manuais, relatórios pouco claros, processos sem visibilidade e decisões tomadas sem evidência.
 
@@ -130,7 +130,7 @@ Minha principal força está em conectar a visão de quem já viveu a operação
 ---
 
 
-## 🤝 Vamos conversar?
+##  Vamos conversar?
 
 Estou aberto a oportunidades de estágio em Dados, BI ou Tecnologia e como Analista de Dados Jr. em São Paulo (híbrido/remoto), especialmente em ambientes onde dados, processos e operação precisam caminhar juntos para apoiar decisões melhores.
 
